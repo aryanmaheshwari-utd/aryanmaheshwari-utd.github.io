@@ -76,6 +76,7 @@ nav .links a:hover{color:var(--ink)}
 .intro{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,64px);align-items:start}
 @media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}}
 .player{display:grid;place-items:center;aspect-ratio:16/9;background:#1a1a1a;color:#fff;text-decoration:none;position:relative}
+.vplayer{display:block;width:100%;max-width:360px;aspect-ratio:9/16;object-fit:cover;background:#1a1a1a;margin:0 auto}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .play{width:72px;height:72px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;transition:transform .2s}
 .player:hover .play{transform:scale(1.07)}
@@ -194,13 +195,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="rule"></div>
     <div class="intro">
       <div>
-        <!-- REPLACE the href with your YouTube (Unlisted) or Drive video link.
-             On GitHub Pages you can embed instead: replace this <a> with
-             <div class="player"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Aryan Maheshwari introduction" allowfullscreen></iframe></div> -->
-        <a class="player" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="Play my 30-second introduction video">
-          <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
-          <span class="cap">0:30 · Tell me about yourself</span>
-        </a>
+        <video class="vplayer" controls playsinline preload="metadata" src="intro-video.mp4#t=0.5" aria-label="Aryan Maheshwari introduction video"></video>
         <p class="vcap">A 30-second introduction: who I am, what I've done in finance so far, and where I'm headed next.</p>
       </div>
       <div class="about">
