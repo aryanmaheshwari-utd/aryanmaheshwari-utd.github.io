@@ -110,12 +110,13 @@ nav .links a:hover{color:var(--ink)}
 .fact{background:#fff;border:1px solid var(--line);padding:26px}
 .fact h3{margin-bottom:8px}
 .fact p{margin:0;color:var(--muted)}
+.fact .when{margin-bottom:8px}
 
 /* contact */
 .contact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
 @media(max-width:700px){.contact{grid-template-columns:minmax(0,1fr)}}
 .photo{width:180px;height:220px;background:var(--grey);border:1px solid var(--line);display:grid;place-items:center;font:600 44px "Playfair Display",serif;color:#9a9a9a;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover}
+.photo{position:relative}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .clist{list-style:none;padding:0;margin:18px 0 24px}
 .clist li{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
 .clist li span{width:90px;flex:none;color:var(--muted);font-size:14.5px}
@@ -133,6 +134,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <a href="#intro">Introduction</a>
       <a href="#experience">Experience</a>
       <a href="#goals">Goals</a>
+      <a href="#communication">Communication</a>
       <a href="#beyond">Beyond work</a>
       <a href="#contact">Contact</a>
     </div>
@@ -215,8 +217,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <article class="card">
         <div class="n">Highlight 1</div>
         <h3>Ernst &amp; Young</h3>
-        <div class="meta">Summer Intern · Pune, India · Summer 2026</div>
-        <p>Supported M&amp;A tax due diligence, helping review target-company records for tax exposure that could affect a transaction.</p>
+        <div class="meta">Summer Intern, Global Compliance and Reporting · Pune, India · Summer 2026</div>
+        <p>Supported M&amp;A tax due diligence for a cross-border transaction, helping review target-company records for tax exposure that could affect the deal.</p>
         <p class="why">What I took away: how detail-level accuracy protects a deal, and how to work inside a global Big Four team.</p>
       </article>
       <article class="card">
@@ -256,7 +258,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
     <div class="resume-row">
       <!-- REPLACE the href with a link to your resume PDF -->
-      <a class="btn solid" href="#" target="_blank" rel="noopener">My resume</a>
+      <a class="btn solid" href="resume.pdf" target="_blank" rel="noopener">My resume (PDF)</a>
     </div>
   </div>
 </section>
@@ -292,14 +294,50 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </ul>
       </div>
     </div>
-    <div class="comm">
-      <h3>My communication goal</h3>
-      <p>Analysis only matters if people act on it. My goal is to explain what a model means in under two minutes, leading with the answer and then the evidence, so that a manager or client can make a decision without reading the spreadsheet.</p>
+  </div>
+</section>
+
+<section class="band grey" id="communication">
+  <div class="wrap">
+    <h2>How I communicate</h2>
+    <div class="rule"></div>
+    <p class="lede" style="margin-bottom:28px">An honest look at my communication strengths, where I'm still growing, and how I prepared the video on this site.</p>
+    <div class="facts">
+      <div class="fact">
+        <div class="when">Strength</div>
+        <h3>Professional outreach</h3>
+        <p>I write my own cold emails to recruiters and faculty, including outreach to Wharton finance professors about my preferred stock research. I keep each one short, specific to the reader, and clear about what I'm asking for.</p>
+      </div>
+      <div class="fact">
+        <div class="when">Strength</div>
+        <h3>Speaking under pressure</h3>
+        <p>This recruiting season I've reached final-round and panel interviews with several companies. Preparing for them taught me to structure answers as situation, action and result, and to tie each story back to what the team needs.</p>
+      </div>
+      <div class="fact">
+        <div class="when">Growth area</div>
+        <h3>Getting to the point faster</h3>
+        <p>Because I enjoy the detail behind the numbers, I can over-explain. I'm practicing bottom-line-up-front: state the conclusion in one sentence, then give only the evidence my audience needs.</p>
+      </div>
+    </div>
+    <div class="more" style="margin-top:20px">
+      <div>
+        <h3>How I prepared my video</h3>
+        <ul>
+          <li>Wrote a script under 80 words so it fit in 30 seconds</li>
+          <li>Structured it as present, past, future: who I am, what I've done, where I'm going</li>
+          <li>Rehearsed until I could deliver it without reading, keeping eye contact with the camera</li>
+          <li>Next time: slow my pace in the opening line and pause before my main point</li>
+        </ul>
+      </div>
+      <div>
+        <h3>My communication goal</h3>
+        <p style="margin-top:10px">Analysis only matters if people act on it. My goal is to explain what a model means in under two minutes, leading with the answer and then the evidence, so that a manager or client can make a decision without reading the spreadsheet.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="band grey" id="beyond">
+<section class="band" id="beyond">
   <div class="wrap">
     <h2>Beyond work</h2>
     <div class="rule"></div>
@@ -322,8 +360,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="band" id="contact">
   <div class="wrap contact">
-    <!-- To add a headshot, replace "AM" with: <img src="headshot.jpg" alt="Aryan Maheshwari"> -->
-    <div class="photo" aria-hidden="true">AM</div>
+    <!-- Shows headshot.jpg from the repo; falls back to initials until it's uploaded -->
+    <div class="photo"><img src="headshot.jpg" alt="Aryan Maheshwari" onerror="this.remove()"><span class="ini">AM</span></div>
     <div>
       <h2>Contact me</h2>
       <p class="lede">I'm looking for Summer 2027 opportunities in corporate finance, FP&amp;A and banking.</p>
@@ -339,6 +377,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Aryan Maheshwari</span><span>Naveen Jindal School of Management, UT Dallas</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Aryan Maheshwari · Naveen Jindal School of Management, UT Dallas</span><span>Designed in black and white so the focus stays on the substance, the way a good financial statement does.</span></div></footer>
 </body>
 </html>
